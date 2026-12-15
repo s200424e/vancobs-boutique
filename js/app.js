@@ -224,7 +224,7 @@
   function desenharSacola() {
     const n = sacola.reduce((s, i) => s + i.qtd, 0);
     const num = $("#numSacola"); num.textContent = n; num.classList.toggle("tem", n > 0);
-    $("#sacolaVazia").hidden = n > 0; $("#sacolaForm").hidden = n === 0;
+    $("#sacolaVazia").hidden = n > 0; $("#sacolaForm").hidden = n === 0; $("#sacolaBarra").hidden = n === 0;
     $("#sacolaItens").innerHTML = sacola.map((i, k) => {
       const p = porId(i.id);
       return `<div class="item">

@@ -260,33 +260,37 @@
         <h2>Sua sacola</h2>
         <button class="fechar" data-fechar-sacola aria-label="Fechar sacola">×</button>
       </header>
-      <div class="sacola__itens" id="sacolaItens"></div>
-      <div class="sacola__vazia" id="sacolaVazia">
-        <p>Sua sacola está vazia.</p>
-        <a href="#loja" class="btn btn--escuro" data-fechar-sacola>Ver a coleção</a>
-      </div>
-      <form class="sacola__pe" id="sacolaForm">
-        <fieldset class="entrega">
-          <legend>Como prefere receber?</legend>
-          <label><input type="radio" name="entrega" value="Retirar na loja" checked><span>Retirar na loja<small>grátis · Jardim Brasília II</small></span></label>
-          <label><input type="radio" name="entrega" value="Entrega em Águas Lindas / DF"><span>Entrega em Águas Lindas / DF<small>a loja confirma a taxa</small></span></label>
-          <label><input type="radio" name="entrega" value="Envio para outra cidade"><span>Envio para outra cidade<small>frete calculado pelo CEP</small></span></label>
-        </fieldset>
-        <div class="campos">
-          <input type="text" id="nomeCliente" placeholder="Seu nome" autocomplete="name">
-          <input type="text" id="cepCliente" placeholder="CEP (se for envio)" inputmode="numeric" autocomplete="postal-code" hidden>
+      <div class="sacola__rolagem">
+        <div class="sacola__itens" id="sacolaItens"></div>
+        <div class="sacola__vazia" id="sacolaVazia">
+          <p>Sua sacola está vazia.</p>
+          <a href="#loja" class="btn btn--escuro" data-fechar-sacola>Ver a coleção</a>
         </div>
+        <form class="sacola__form" id="sacolaForm">
+          <fieldset class="entrega">
+            <legend>Como prefere receber?</legend>
+            <label><input type="radio" name="entrega" value="Retirar na loja" checked><span>Retirar na loja<small>grátis · Jardim Brasília II</small></span></label>
+            <label><input type="radio" name="entrega" value="Entrega em Águas Lindas / DF"><span>Entrega em Águas Lindas / DF<small>a loja confirma a taxa</small></span></label>
+            <label><input type="radio" name="entrega" value="Envio para outra cidade"><span>Envio para outra cidade<small>frete calculado pelo CEP</small></span></label>
+          </fieldset>
+          <div class="campos">
+            <input type="text" id="nomeCliente" placeholder="Seu nome" autocomplete="name">
+            <input type="text" id="cepCliente" placeholder="CEP (se for envio)" inputmode="numeric" autocomplete="postal-code" hidden>
+          </div>
+        </form>
+      </div>
+      <div class="sacola__barra" id="sacolaBarra">
         <div class="totais">
           <p><span>Subtotal</span><b id="subtotal"></b></p>
           <p class="totais__desc" id="linhaLook" hidden><span>Desconto do look</span><b id="descLook"></b></p>
           <p class="totais__pix"><span>No Pix</span><b id="totalPix"></b></p>
           <p class="totais__parc" id="parcelas"></p>
         </div>
-        <button class="btn btn--escuro btn--largo btn--wa" type="submit">
+        <button class="btn btn--escuro btn--largo btn--wa" type="submit" form="sacolaForm">
           <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Z"/></svg>
           Finalizar pelo WhatsApp
         </button>
-      </form>
+      </div>
     </div>
   </aside>
 
